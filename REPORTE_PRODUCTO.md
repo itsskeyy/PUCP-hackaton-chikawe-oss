@@ -1,6 +1,5 @@
 # Reporte del producto · chikaweños
 
-> **Plantilla.** Copia este archivo a la raíz del repositorio de tu equipo y responde cada sección. Sé breve y concreto: 1 a 2 párrafos por pregunta, con números donde puedas. El jurado lo lee durante la preselección.
 
 **Integrantes:** Keith Milagros Salas Reategui, Paolo Francisco Solano Chuquillanqui , Jorge Francisco Sallo Escalante
 
