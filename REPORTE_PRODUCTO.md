@@ -1,8 +1,9 @@
-# Reporte del producto · [Nombre del equipo]
+# Reporte del producto · chikaweños
 
 > **Plantilla.** Copia este archivo a la raíz del repositorio de tu equipo y responde cada sección. Sé breve y concreto: 1 a 2 párrafos por pregunta, con números donde puedas. El jurado lo lee durante la preselección.
 
-**Integrantes:** [Nombre 1], [Nombre 2], [Nombre 3], [Nombre 4]
+**Integrantes:** Keith Milagros Salas Reategui, Paolo Francisco Solano Chuquillanqui , Jorge Francisco Sallo Escalante
+
 **Producto:** [link al aplicativo o "se ejecuta en local, ver README"]
 **Video pitch:** [link]
 
