@@ -2,6 +2,7 @@
 data/*
 !data/README.md
 *.npz
+!models/*.npz
 *.csv
 
 # Caché del GFS y salidas del producto
