@@ -1,5 +1,5 @@
 """
-ChacraClima 3K · Hackathon IA PUCP 2026 (Reto Cordillera Blanca)
+AndesBlancos.ai · Hackathon IA PUCP 2026 (Reto Cordillera Blanca)
 Ejecutar desde la raíz del repo:   streamlit run app/app.py
 
 GFS real (Open-Meteo) -> models/modelo.pt -> semáforo agrícola + boletín WhatsApp + evidencia 3 km vs 27 km.
@@ -219,7 +219,7 @@ def tarjeta(c):
 
 
 def armar_boletin(com, alt, cultivo, c1, c2, c3):
-    es = (f"🌾 ChacraClima 3K · {com} ({alt:.0f} m) · {cultivo}\n"
+    es = (f"🌾 AndesBlancos.ai · {com} ({alt:.0f} m) · {cultivo}\n"
           f"🥶 Madrugada: {c1['nivel']}. {c1['dato']} {c1['accion']}\n"
           f"💨 Fumigación: {c2['nivel']}. {c2['dato']}\n"
           f"💧 Riego/sanidad: {c3['nivel']}. {c3['dato']}")
@@ -328,7 +328,7 @@ if pts and st.session_state.get("_clic") != (pts[0]["x"], pts[0]["y"]):
                                       int(np.abs(S["wrf_lons"] - pts[0]["x"]).argmin()))
     st.session_state["comunidad"] = OPCION_MAPA
 
-st.title("🌾 ChacraClima 3K")
+st.title("🌾 AndesBlancos.ai")
 st.caption("Alertas agrícolas del Callejón de Huaylas · IA a 3 km sobre el pronóstico global GFS · Hackathon IA PUCP 2026")
 vista = st.radio("Vista", ["👩‍🌾 Agricultor (simple)", "🔬 Completa (respaldo técnico)"], horizontal=True, label_visibility="collapsed")
 if R["aviso"]:
