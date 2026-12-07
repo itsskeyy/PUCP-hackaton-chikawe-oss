@@ -21,7 +21,7 @@ import modelo_chacra as mc
 
 APP = Path(__file__).resolve().parent
 RAIZ = APP.parent
-RUTA_STATIC = RAIZ / "data" / "static.npz"
+RUTA_STATIC = RAIZ / "models" / "static_app.npz"   # relieve y coordenadas (ya viene en el repo; no hace falta bajar data de Kaggle)
 CACHE_GFS = APP / "gfs_cache.npz"   # >>> AQUÍ <<< opcional: sube un gfs_cache.npz reciente al repo para que la demo
 #                                     del jurado funcione sin internet (la app lo marcará como "caché antigua").
 DEM_NEVADO = 4200                   # m: sobre esto se enmascara como nevado / no agrícola
@@ -109,7 +109,7 @@ def correr(_modelo, _static):
         X, t, origen = d["X"], d["times"], "caché antigua (sin conexión)"
     Xw, tw = make_windows(X, t)
     Xw, tw = Xw[2:], tw[2:]                             # las 2 primeras ventanas repiten horas
-    Y, aviso = mc.predecir(Xw, _static, _modelo)
+    Y, aviso = mc.predecir(Xw, _static, _modelo, tw)
     Yg = mc.gfs_vecino(Xw[:, -1], _static)
     idx = pd.to_datetime(tw, format="%Y%m%d%H") - pd.Timedelta(hours=5)   # UTC -> hora Perú
     return dict(Y=Y, Yg=Yg, idx=idx, origen=origen, aviso=aviso)
@@ -307,7 +307,7 @@ def grafico_48h(idx, ser_ia, ser_gfs, cu):
 # APP
 # ---------------------------------------------------------------------------
 if not RUTA_STATIC.exists():
-    st.error(f"Falta {RUTA_STATIC}. Baja la data de Kaggle a la carpeta data/ (ver README)."); st.stop()
+    st.error(f"Falta {RUTA_STATIC}. Debe estar en models/ (ver README)."); st.stop()
 S = cargar_static()
 try:
     R = correr(cargar_modelo(), S)
@@ -332,7 +332,7 @@ st.title("🌾 ChacraClima 3K")
 st.caption("Alertas agrícolas del Callejón de Huaylas · IA a 3 km sobre el pronóstico global GFS · Hackathon IA PUCP 2026")
 vista = st.radio("Vista", ["👩‍🌾 Agricultor (simple)", "🔬 Completa (respaldo técnico)"], horizontal=True, label_visibility="collapsed")
 if R["aviso"]:
-    st.error("⚠️ " + R["aviso"] + "  (>>> AQUÍ <<< coloca models/modelo.pt, models/norm.npz y la arquitectura en modelo_chacra.py)")
+    st.error("⚠️ " + R["aviso"])
 
 c_a, c_b, c_c = st.columns(3)
 com = c_a.selectbox("Comunidad / sector", list(COMUNIDADES) + [OPCION_MAPA], key="comunidad")
