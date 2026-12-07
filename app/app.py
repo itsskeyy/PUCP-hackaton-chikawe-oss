@@ -28,7 +28,7 @@ DEM_NEVADO = 4200                   # m: sobre esto se enmascara como nevado / n
 UMBRAL_FUMIGAR_MS = 3.0             # m/s (~11 km/h): por debajo, fumigar es seguro
 AJUSTE_POR_ALTURA = False           # True: corrige T de la celda a la altura real de la comunidad (-6.5 °C/km)
 
-st.set_page_config(page_title="ChacraClima 3K", page_icon="🌾", layout="wide")
+st.set_page_config(page_title="AndesBlancos.ai", page_icon="🏔️", layout="wide")
 
 # ---------------------------------------------------------------------------
 # CATÁLOGOS  (coordenadas aproximadas y umbrales: >>> AQUÍ <<< validar con INIA / extensionistas)
