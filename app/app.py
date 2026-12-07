@@ -328,7 +328,7 @@ if pts and st.session_state.get("_clic") != (pts[0]["x"], pts[0]["y"]):
                                       int(np.abs(S["wrf_lons"] - pts[0]["x"]).argmin()))
     st.session_state["comunidad"] = OPCION_MAPA
 
-st.title("🌾 AndesBlancos.ai")
+st.title("🏔️ AndesBlancos.ai")
 st.caption("Alertas agrícolas del Callejón de Huaylas · IA a 3 km sobre el pronóstico global GFS · Hackathon IA PUCP 2026")
 vista = st.radio("Vista", ["👩‍🌾 Agricultor (simple)", "🔬 Completa (respaldo técnico)"], horizontal=True, label_visibility="collapsed")
 if R["aviso"]:
