@@ -3,8 +3,8 @@
 
 **Integrantes:** Keith Milagros Salas Reategui, Paolo Francisco Solano Chuquillanqui , Jorge Francisco Sallo Escalante
 
-**Producto:** [link al aplicativo o "se ejecuta en local, ver README"]
-**Video pitch:** [link]
+**Producto:** https://andesblancos-ai.streamlit.app/
+**Video pitch:** https://www.youtube.com/watch?v=mC2MUHNGz9M
 
 ---
 
