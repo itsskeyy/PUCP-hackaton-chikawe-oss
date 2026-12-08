@@ -2,8 +2,8 @@
 
 Aplicativo de soporte a la decisión agrícola que transforma pronósticos meteorológicos globales (GFS ~27 km) en mapas horarios de **3 km de resolución** mediante *downscaling* con Deep Learning, generando alertas diarias y boletines bilingües (**español y quechua ancashino**) para pequeños y medianos agricultores del Callejón de Huaylas (Áncash).
 
-* **Aplicativo en vivo:** [PEGAR_AQUÍ_EL_LINK_DE_STREAMLIT_CLOUD]
-* **Video Pitch (máx. 5 min):** [PEGAR_AQUÍ_EL_LINK_PÚBLICO_DEL_VIDEO]
+* **Aplicativo en vivo:** https://andesblancos-ai.streamlit.app/
+* **Video Pitch (máx. 5 min):** https://www.youtube.com/watch?v=mC2MUHNGz9M
 * **Reporte técnico del producto:** Ver [`REPORTE_PRODUCTO.md`](REPORTE_PRODUCTO.md)
 
 ## Equipo — chikaweños
